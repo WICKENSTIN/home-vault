@@ -1,0 +1,22 @@
+{
+  "name": "HomeSafe Smart Family Safe",
+  "short_name": "HomeSafe",
+  "description": "Your family's smart home safe - offline utility.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#1D9E75",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
