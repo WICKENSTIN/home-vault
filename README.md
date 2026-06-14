@@ -1,0 +1,1 @@
+Here's a simple application that can help you to keep track of ur expences. this is an offline application open the link and download the application and start tracking ur expences. The soul idea is to help to manage with thr house-hold expences, bils, groceries, etc and can be used for personal uses. there's an option to creat new tab as required.
