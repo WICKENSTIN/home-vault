@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HomeSafe - Smart Family Safe</title>
+    <!-- Web App Manifest for PWA -->
+    <link rel="manifest" href="manifest.json">
+    <!-- Theme and Icon metadata -->
+    <meta name="theme-color" content="#1D9E75">
+    <link rel="apple-touch-icon" href="icon_192.png">
+    
+    <!-- Offline React and ReactDOM -->
+    <script src="js/react.production.min.js"></script>
+    <script src="js/react-dom.production.min.js"></script>
+    <!-- Offline Babel Compiler -->
+    <script src="js/babel.min.js"></script>
+    <style>
+        /* Modern reset and aesthetics */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9f8;
+            font-family: system-ui, -apple-system, sans-serif;
+            color: #333;
+        }
+        /* Style scrollbars to look modern and premium */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.03);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.15);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <!-- Load and compile JSX directly in browser -->
+    <script type="text/babel" src="HOME_SAFE.jsx"></script>
+    
+    <!-- Register Service Worker for PWA installation -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('Service Worker registered successfully:', reg.scope))
+                    .catch(err => console.log('Service Worker registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>
